@@ -1,0 +1,538 @@
+/* =========================
+   SEA FISHING HUB THEME
+========================= */
+
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+
+
+
+body {
+
+
+    min-height: 100vh;
+
+
+    margin: 0;
+
+
+    font-family:
+            "Trebuchet MS",
+            Arial,
+            sans-serif;
+
+
+
+    background:
+
+            linear-gradient(
+                    rgba(0,40,60,0.65),
+                    rgba(0,70,90,0.75)
+            ),
+
+            url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+
+
+    background-size: cover;
+
+
+    background-position: center;
+
+
+    background-attachment: fixed;
+
+
+
+    color:#1b1b1b;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+      NAVBAR
+===================== */
+
+
+.custom-navbar {
+
+
+    background:
+
+            rgba(0,45,65,0.90);
+
+
+
+    backdrop-filter: blur(8px);
+
+
+
+    padding:18px 40px;
+
+
+
+    border-bottom:
+
+            2px solid #90e0ef;
+
+
+}
+
+
+
+.navbar-brand {
+
+
+    font-size:28px;
+
+
+    font-weight:900;
+
+
+    letter-spacing:1px;
+
+
+}
+
+
+
+
+.nav-link {
+
+
+    color:white !important;
+
+
+    margin-left:20px;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+
+.nav-link:hover {
+
+
+    color:#ffd166 !important;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+        CONTENT BOX
+===================== */
+
+
+.page-box {
+
+
+
+    margin-top:60px;
+
+
+    background:
+
+            rgba(255,255,255,0.88);
+
+
+
+    padding:40px;
+
+
+    border-radius:10px 35px 10px 35px;
+
+
+
+    box-shadow:
+
+            0 20px 40px
+            rgba(0,0,0,0.45);
+
+
+
+    animation:
+
+            appear 0.5s ease;
+
+
+
+}
+
+
+
+
+
+@keyframes appear {
+
+
+    from {
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+
+    to {
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+.form-box {
+
+
+    max-width:750px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* =====================
+        TITLES
+===================== */
+
+
+h1 {
+
+
+    color:#003049;
+
+
+    font-weight:900;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+h3 {
+
+
+    color:#006d77;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+          TABLE
+===================== */
+
+
+.table {
+
+
+    overflow:hidden;
+
+
+    border-radius:15px;
+
+
+}
+
+
+
+.table th {
+
+
+    background:#006d77 !important;
+
+
+    color:white;
+
+
+    padding:15px;
+
+
+}
+
+
+
+.table td {
+
+
+    background:
+
+            rgba(255,255,255,0.85);
+
+
+
+    padding:14px;
+
+
+}
+
+
+
+.table tr:hover td {
+
+
+    background:#caf0f8;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+        BUTTONS
+===================== */
+
+
+
+.btn-primary {
+
+
+    background:#0077b6;
+
+
+    border:none;
+
+
+}
+
+
+
+
+.btn-primary:hover {
+
+
+    background:#023e8a;
+
+
+}
+
+
+
+
+.btn-danger {
+
+
+    background:#d62828;
+
+
+}
+
+
+
+
+.btn-warning {
+
+
+    background:#ffb703;
+
+
+}
+
+
+
+
+
+
+.btn {
+
+
+    border-radius:30px;
+
+
+    padding:
+
+            8px 22px;
+
+
+    transition:0.3s;
+
+
+}
+
+
+
+
+.btn:hover {
+
+
+    transform:
+
+            translateY(-3px);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+        FORM
+===================== */
+
+
+
+.form-control,
+.form-select {
+
+
+
+    border-radius:20px;
+
+
+    border:
+
+            2px solid #90e0ef;
+
+
+
+    padding:12px;
+
+
+}
+
+
+
+
+.form-control:focus,
+.form-select:focus {
+
+
+
+    box-shadow:
+
+            0 0 10px #00b4d8;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* =====================
+       HOME CARDS
+===================== */
+
+
+.sea-card {
+
+
+
+    min-height:180px;
+
+
+
+    background:
+
+            linear-gradient(
+                    145deg,
+                    white,
+                    #caf0f8
+            );
+
+
+
+    border-radius:25px;
+
+
+
+    padding:30px;
+
+
+
+    box-shadow:
+
+            0 10px 25px
+            rgba(0,0,0,0.25);
+
+
+
+    transition:0.35s;
+
+
+}
+
+
+
+
+.sea-card:hover {
+
+
+
+    transform:
+
+            translateY(-10px)
+            scale(1.03);
+
+
+
+}

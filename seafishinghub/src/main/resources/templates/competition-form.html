@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+
+<head>
+
+
+    <title>Gestione competizione</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+
+    <link rel="stylesheet"
+          th:href="@{/css/style.css}">
+
+
+</head>
+
+
+
+
+<body>
+
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+
+
+
+<div class="container page-box form-box">
+
+
+
+    <h1>
+        🏆 Gestione competizione
+    </h1>
+
+
+
+
+
+    <form th:action="@{/admin/competitions/save}"
+
+          th:object="${competition}"
+
+          method="post">
+
+
+
+
+
+        <input type="hidden"
+
+               th:field="*{id}">
+
+
+
+
+
+
+        <label class="form-label">
+            Nome competizione
+        </label>
+
+
+        <input class="form-control"
+
+               th:field="*{name}">
+
+
+        <div class="text-danger"
+
+             th:errors="*{name}">
+        </div>
+
+
+
+
+
+
+
+        <label class="form-label mt-3">
+
+            Data
+
+        </label>
+
+
+        <input class="form-control"
+
+               type="date"
+
+               th:field="*{date}">
+
+
+        <div class="text-danger"
+
+             th:errors="*{date}">
+        </div>
+
+
+
+
+
+
+
+
+
+        <label class="form-label mt-3">
+
+            Descrizione
+
+        </label>
+
+
+        <textarea class="form-control"
+
+                  th:field="*{description}">
+
+</textarea>
+
+
+
+
+
+
+
+
+
+        <label class="form-label mt-3">
+
+            Spot pesca
+
+        </label>
+
+
+
+        <select class="form-select"
+
+                th:field="*{spot}">
+
+
+
+            <option value="">
+
+                -- scegli --
+
+            </option>
+
+
+
+            <option th:each="spot : ${spots}"
+
+                    th:value="${spot.id}"
+
+                    th:text="${spot.name}">
+
+            </option>
+
+
+
+        </select>
+
+
+
+
+
+
+
+
+
+
+        <label class="form-label mt-3">
+
+            Partecipanti
+
+        </label>
+
+
+
+
+
+        <select class="form-select"
+
+                multiple
+
+                th:field="*{fishermen}">
+
+
+
+
+
+            <option th:each="fisherman : ${fishermen}"
+
+                    th:value="${fisherman.id}"
+
+                    th:text="${fisherman.nickname}">
+
+
+            </option>
+
+
+
+        </select>
+
+
+
+
+        <small class="text-muted">
+
+            CTRL + click per scegliere più pescatori
+
+        </small>
+
+
+
+
+
+
+
+
+
+        <br>
+
+
+
+
+
+        <button class="btn btn-primary mt-4"
+
+                type="submit">
+
+
+            Salva
+
+        </button>
+
+
+
+
+
+
+        <a class="btn btn-secondary mt-4"
+
+           th:href="@{/competitions}">
+
+
+            Annulla
+
+
+        </a>
+
+
+
+
+
+    </form>
+
+
+
+</div>
+
+
+
+
+</body>
+
+
+</html>

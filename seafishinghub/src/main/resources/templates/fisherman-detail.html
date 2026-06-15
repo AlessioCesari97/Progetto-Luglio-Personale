@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+
+<head>
+
+
+    <title>Pescatore</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+
+          rel="stylesheet">
+
+
+    <link rel="stylesheet"
+
+          th:href="@{/css/style.css}">
+
+
+</head>
+
+
+
+
+
+<body>
+
+
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+
+</div>
+
+
+
+
+
+
+
+
+<div class="container page-box">
+
+
+
+
+
+    <h1 th:text="${fisherman.nickname}">
+
+    </h1>
+
+
+
+
+
+
+
+    <h3>
+
+        Dati pescatore
+
+    </h3>
+
+
+
+
+
+
+
+    <p>
+
+        Nome:
+
+
+        <span th:text="${fisherman.firstName}">
+
+</span>
+
+
+
+    </p>
+
+
+
+
+
+
+
+
+
+    <p>
+
+        Cognome:
+
+
+        <span th:text="${fisherman.lastName}">
+
+</span>
+
+
+
+    </p>
+
+
+
+
+
+
+
+
+
+    <p>
+
+        Esperienza:
+
+
+        <span th:text="${fisherman.experienceYears}">
+
+</span>
+
+        anni
+
+
+    </p>
+
+
+
+
+
+
+
+
+
+    <h3>
+
+        🎣 Catture effettuate
+
+    </h3>
+
+
+
+
+
+
+
+
+    <ul>
+
+
+
+
+        <li th:each="catchFish : ${fisherman.catches}"
+
+            th:text="${catchFish.species.name + ' - ' + catchFish.weight + ' kg'}">
+
+
+
+        </li>
+
+
+
+
+
+
+    </ul>
+
+
+
+
+
+
+</div>
+
+
+
+
+</body>
+
+
+
+</html>
